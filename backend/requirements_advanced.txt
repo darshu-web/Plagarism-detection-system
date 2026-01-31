@@ -1,0 +1,17 @@
+# Additional advanced dependencies for similarity detection
+transformers==4.37.2
+accelerate==0.26.1
+
+# For advanced text processing
+langdetect==1.0.9
+lingua-language-detector==2.0.2
+
+# For better fuzzy matching
+rapidfuzz==3.6.1
+jellyfish==1.0.3
+
+# For advanced NLP features
+neuralcoref==4.0  # Coreference resolution (may need special install)
+
+# For graph-based alignment
+networkx==3.2.1

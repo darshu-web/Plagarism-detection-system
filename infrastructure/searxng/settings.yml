@@ -1,0 +1,58 @@
+use_default_settings: true
+
+general:
+  debug: false
+  instance_name: "AntiPlag Search"
+  
+server:
+  secret_key: "searxng_secret_key_change_this_in_production"
+  limiter: false
+  image_proxy: true
+  
+ui:
+  static_use_hash: true
+  default_locale: "en"
+  
+search:
+  safe_search: 0
+  autocomplete: "google"
+  default_lang: "en"
+  formats:
+    - html
+    - json
+
+outgoing:
+  request_timeout: 10.0
+  max_request_timeout: 15.0
+  
+engines:
+  # Wikipedia - High Priority
+  - name: wikipedia
+    engine: wikipedia
+    shortcut: wiki
+    base_url: 'https://{language}.wikipedia.org/'
+    categories: general
+    weight: 3
+    
+  # Google Scholar - Academic Sources
+  - name: google scholar
+    engine: google_scholar
+    shortcut: gsc
+    categories: science
+    weight: 2
+    
+  # Bing - General Web
+  - name: bing
+    engine: bing
+    shortcut: bi
+    categories: general
+    weight: 1
+    disabled: false
+    
+  # DuckDuckGo - Fallback
+  - name: duckduckgo
+    engine: duckduckgo
+    shortcut: ddg
+    categories: general
+    weight: 1
+    disabled: false

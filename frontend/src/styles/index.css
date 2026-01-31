@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  /* Highlight styles for plagiarism spans */
+  .highlight-low {
+    @apply bg-green-200 bg-opacity-30 border-b-2 border-green-500 cursor-pointer transition-all hover:bg-opacity-50;
+  }
+  
+  .highlight-medium {
+    @apply bg-yellow-200 bg-opacity-40 border-b-2 border-yellow-600 cursor-pointer transition-all hover:bg-opacity-60;
+  }
+  
+  .highlight-high {
+    @apply bg-red-200 bg-opacity-50 border-b-2 border-red-600 cursor-pointer transition-all hover:bg-opacity-70;
+  }
+  
+  .highlight-selected {
+    @apply ring-2 ring-blue-500 ring-offset-2;
+  }
+}

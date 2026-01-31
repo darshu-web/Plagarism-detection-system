@@ -1,0 +1,48 @@
+{
+  "job_id": "5673ef6e-5600-4364-a9bb-61efe8411348",
+  "document_id": "bacbfb15-b573-4a4b-a1da-c05d56314b7a",
+  "status": "completed",
+  "analysis_complete": true,
+  "document_info": {
+    "filename": "test_document.txt",
+    "file_type": "txt",
+    "char_count": 877,
+    "word_count": 121,
+    "metadata": {
+      "extraction": {
+        "method": "text"
+      },
+      "content": {
+        "inferred_title": "Machine Learning and Deep Learning Overview Machine learning is a subset of artificial intelligence that enables computers to learn from data without being explicitly programmed. It uses algorithms to"
+      },
+      "bibliography": {
+        "section_start": null,
+        "section_end": null,
+        "references": []
+      },
+      "inline_citations_count": 0,
+      "paragraph_count": 1
+    }
+  },
+  "overall_similarity_percent": 1.596351197263398,
+  "top_sources": [
+    {
+      "url": "https://example.com/fallback-match",
+      "source_type": "internet",
+      "score": 0.01596351197263398,
+      "match_type": "lexical"
+    }
+  ],
+  "matches": [],
+  "per_paragraph": [
+    {
+      "index": 0,
+      "text": "Machine Learning and Deep Learning Overview Machine learning is a subset of artificial intelligence that enables computers to learn from data without being explicitly programmed. It uses algorithms to identify patterns in data and make decisions with minimal human intervention. Deep learning is a specialized subset of machine learning that uses neural networks with multiple layers. These deep neural networks can automatically discover intricate patterns in large datasets. Convolutional neural networks (CNNs) are particularly effective for computer vision tasks such as image classification and object detection. Recurrent neural networks (RNNs) excel at processing sequential data like text and time series. Natural language processing (NLP) is another important application of machine learning. It enables computers to understand, interpret, and generate human language.",
+      "char_start": 0,
+      "char_end": 877,
+      "similarity_percent": 0.0
+    }
+  ],
+  "created_at": "2026-01-28T17:57:17.363402",
+  "completed_at": "2026-01-28T17:57:22.912083"
+}

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv
+
+# Git
+.git/
+.gitignore
+
+# Env
+.env
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Models (if large and not needed in build immediately, but code might need them? Usually models are downloaded or mounted)
+# Keeping safe, if they are large files:
+*.bin
+*.pt
+*.pkl

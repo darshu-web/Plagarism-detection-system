@@ -1,0 +1,53 @@
+﻿
+======================================================================
+  PLAGIARISM DETECTION - END-TO-END TEST
+======================================================================
+
+----------------------------------------------------------------------
+  1. Health Check
+----------------------------------------------------------------------
+Status: 200
+Response: {'status': 'healthy'}
+python : Traceback (most recent call last):
+At line:1 char:1
++ python test_full_flow.py 2>&1 | Out-File 
+-FilePath test_output.txt -E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified:  
+   (Traceback (most recent call last)::Stri  
+  ng) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandE 
+   rror
+ 
+  File "C:\Users\nagaj\Downloads\stage1\backe
+nd\test_full_flow.py", line 37, in 
+test_workflow
+    print("\u2705 API is healthy")
+  File "C:\Program 
+Files\Python310\lib\encodings\cp1252.py", 
+line 19, in encode
+    return codecs.charmap_encode(input,self.e
+rrors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't 
+encode character '\u2705' in position 0: 
+character maps to <undefined>
+
+During handling of the above exception, 
+another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\nagaj\Downloads\stage1\backe
+nd\test_full_flow.py", line 251, in <module>
+    test_workflow()
+  File "C:\Users\nagaj\Downloads\stage1\backe
+nd\test_full_flow.py", line 39, in 
+test_workflow
+    print(f"\u274c Failed to connect: {e}")
+  File "C:\Program 
+Files\Python310\lib\encodings\cp1252.py", 
+line 19, in encode
+    return codecs.charmap_encode(input,self.e
+rrors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't 
+encode character '\u274c' in position 0: 
+character maps to <undefined>
